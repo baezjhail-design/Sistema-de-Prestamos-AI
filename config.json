@@ -1,0 +1,18 @@
+{
+  "app_name": "PrestaFast",
+  "version": "0.2.0",
+  "theme": "light",
+  "chat_url": "http://localhost:3000/chat",
+  "chat_project_path": "CHATBOT AI",
+  "chat_start_command": "npm run dev",
+  "chat_start_timeout_seconds": 15,
+  "database": {
+    "path": "prestafast.db",
+    "echo": false
+  },
+  "security": {
+    "bcrypt_rounds": 12,
+    "create_default_admin": false,
+    "default_admin_password": null
+  }
+}
